@@ -1,0 +1,98 @@
+<mxfile host="app.diagrams.net" agent="ChatGPT">
+  <diagram id="massage-db-erd" name="Masszázs vállalkozás adatbázis">
+    <mxGraphModel dx="1954" dy="1030" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1600" pageHeight="1200" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="Ugyfelek" parent="1" style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=4;fillColor=#FFFFFF;strokeColor=#4F81BD;fontColor=#1F1F1F;fontSize=13;shadow=0;" value="&lt;div style=&quot;font-size:12px;line-height:1.5;padding:6px&quot;&gt;&lt;b&gt;Ugyfelek&lt;/b&gt;&lt;br&gt;&lt;font color=&quot;#1565C0&quot;&gt;&lt;b&gt;PK&lt;/b&gt;&lt;/font&gt; ugyfel_id INT&lt;br&gt;nev VARCHAR(100)&lt;br&gt;telefon VARCHAR(20)&lt;br&gt;email VARCHAR(120)&lt;br&gt;megjegyzes TEXT&lt;/div&gt;" vertex="1">
+          <mxGeometry height="133" width="270" x="400" y="880" as="geometry" />
+        </mxCell>
+        <mxCell id="Masszorok" parent="1" style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=4;fillColor=#FFFFFF;strokeColor=#4F81BD;fontColor=#1F1F1F;fontSize=13;shadow=0;" value="&lt;div style=&quot;font-size:12px;line-height:1.5;padding:6px&quot;&gt;&lt;b&gt;Masszorok&lt;/b&gt;&lt;br&gt;&lt;font color=&quot;#1565C0&quot;&gt;&lt;b&gt;PK&lt;/b&gt;&lt;/font&gt; masszor_id INT&lt;br&gt;nev VARCHAR(100)&lt;br&gt;telefon VARCHAR(20)&lt;br&gt;email VARCHAR(120)&lt;br&gt;aktiv BOOLEAN&lt;/div&gt;" vertex="1">
+          <mxGeometry height="133" width="270" x="1210" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="Szolgaltatasok" parent="1" style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=4;fillColor=#FFFFFF;strokeColor=#4F81BD;fontColor=#1F1F1F;fontSize=13;shadow=0;" value="&lt;div style=&quot;font-size:12px;line-height:1.5;padding:6px&quot;&gt;&lt;b&gt;Szolgaltatasok&lt;/b&gt;&lt;br&gt;&lt;font color=&quot;#1565C0&quot;&gt;&lt;b&gt;PK&lt;/b&gt;&lt;/font&gt; szolgaltatas_id INT&lt;br&gt;nev VARCHAR(100)&lt;br&gt;leiras TEXT&lt;br&gt;idotartam_perc INT&lt;br&gt;ar INT&lt;/div&gt;" vertex="1">
+          <mxGeometry height="133" width="270" x="960" y="270" as="geometry" />
+        </mxCell>
+        <mxCell id="Idopontok" parent="1" style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=4;fillColor=#FFFFFF;strokeColor=#4F81BD;fontColor=#1F1F1F;fontSize=13;shadow=0;" value="&lt;div style=&quot;font-size:12px;line-height:1.5;padding:6px&quot;&gt;&lt;b&gt;Foglalas&lt;/b&gt;&lt;br&gt;&lt;font color=&quot;#1565C0&quot;&gt;&lt;b&gt;PK&lt;/b&gt;&lt;/font&gt;&amp;nbsp;foglalas_id INT&lt;br&gt;&lt;font color=&quot;#1565C0&quot;&gt;&lt;b&gt;FK&lt;/b&gt;&lt;/font&gt;&amp;nbsp;kezeles_id INT&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;&amp;nbsp; &amp;nbsp; FK ugyfel_id INT&lt;br&gt;kezdes DATETIME&lt;br&gt;statusz VARCHAR(20)&lt;br&gt;megjegyzes TEXT&lt;br&gt;&lt;b style=&quot;background-color: transparent; color: rgb(21, 101, 192);&quot;&gt;FK&amp;nbsp;&amp;nbsp;&lt;/b&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(31, 31, 31), rgb(210, 210, 210));&quot;&gt;ertekeles_id INT&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="276" width="270" x="650" y="530" as="geometry" />
+        </mxCell>
+        <mxCell id="Helyisegek" parent="1" style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=4;fillColor=#FFFFFF;strokeColor=#4F81BD;fontColor=#1F1F1F;fontSize=13;shadow=0;" value="&lt;div style=&quot;font-size:12px;line-height:1.5;padding:6px&quot;&gt;&lt;b&gt;Helysegek&lt;/b&gt;&lt;br&gt;&lt;font color=&quot;#1565C0&quot;&gt;&lt;b&gt;PK&lt;/b&gt;&lt;/font&gt; helyiseg_id INT&lt;br&gt;nev VARCHAR(60)&lt;br&gt;ferohely INT&lt;br&gt;megjegyzes TEXT&lt;/div&gt;" vertex="1">
+          <mxGeometry height="120" width="270" x="1130" y="610" as="geometry" />
+        </mxCell>
+        <mxCell id="rel1" edge="1" parent="1" source="Ugyfelek" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=ERone;startArrow=ERmany;endFill=0;strokeColor=#666666;fontSize=11;labelBackgroundColor=#FFFFFF;entryX=0.5;entryY=1;entryDx=0;entryDy=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" target="Idopontok" value="1 : N">
+          <mxGeometry relative="1" x="0.099" as="geometry">
+            <mxPoint x="730" y="1345" as="sourcePoint" />
+            <mxPoint x="775" y="800" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rel2" edge="1" parent="1" source="Masszorok" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=ERone;startArrow=ERmany;endFill=0;strokeColor=#666666;fontSize=11;labelBackgroundColor=#FFFFFF;" target="MHIGxtxw2MgrD9JVDeFL-1" value="1 : N">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="930" y="210" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rel3" edge="1" parent="1" source="Szolgaltatasok" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=ERone;startArrow=ERmany;endFill=0;strokeColor=#666666;fontSize=11;labelBackgroundColor=#FFFFFF;" target="MHIGxtxw2MgrD9JVDeFL-1" value="1 : N">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="rel4" edge="1" parent="1" source="Helyisegek" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=ERone;startArrow=ERmany;endFill=0;strokeColor=#666666;fontSize=11;labelBackgroundColor=#FFFFFF;" target="Idopontok" value="1 : N">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Masszazsolajok" parent="1" style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=4;fillColor=#FFFFFF;strokeColor=#4F81BD;fontColor=#1F1F1F;fontSize=13;shadow=0;" value="&lt;div style=&quot;font-size:12px;line-height:1.5;padding:6px&quot;&gt;&lt;b&gt;Masszazsolajok&lt;/b&gt;&lt;br&gt;&lt;font color=&quot;#1565C0&quot;&gt;&lt;b&gt;PK&lt;/b&gt;&lt;/font&gt; olaj_id INT&lt;br&gt;&lt;b style=&quot;color: rgb(21, 101, 192);&quot;&gt;FK &lt;/b&gt;marka_id INT&lt;br&gt;nev VARCHAR(100)&lt;br&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="100" width="270" x="180" y="432" as="geometry" />
+        </mxCell>
+        <mxCell id="Ertekelesek" parent="1" style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=4;fillColor=#FFFFFF;strokeColor=#4F81BD;fontColor=#1F1F1F;fontSize=13;shadow=0;" value="&lt;div style=&quot;font-size:12px;line-height:1.5;padding:6px&quot;&gt;&lt;b&gt;Ertekelesek&lt;/b&gt;&lt;br&gt;&lt;font color=&quot;#1565C0&quot;&gt;&lt;b&gt;PK&lt;/b&gt;&lt;/font&gt; ertekeles_id INT&lt;br&gt;&lt;font color=&quot;#1565C0&quot;&gt;&lt;b&gt;FK&lt;/b&gt;&lt;/font&gt;&amp;nbsp;foglalas_id INT&lt;br&gt;csillag INT&lt;br&gt;velemeny TEXT&lt;br&gt;datum DATE&lt;/div&gt;" vertex="1">
+          <mxGeometry height="146" width="270" x="200" y="660" as="geometry" />
+        </mxCell>
+        <mxCell id="Munkarend" parent="1" style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=4;fillColor=#FFFFFF;strokeColor=#4F81BD;fontColor=#1F1F1F;fontSize=13;shadow=0;" value="&lt;div style=&quot;font-size:12px;line-height:1.5;padding:6px&quot;&gt;&lt;b&gt;Munkarend&lt;/b&gt;&lt;br&gt;&lt;font color=&quot;#1565C0&quot;&gt;&lt;b&gt;PK&lt;/b&gt;&lt;/font&gt; munkarend_id INT&lt;br&gt;&lt;font color=&quot;#1565C0&quot;&gt;&lt;b&gt;FK&lt;/b&gt;&lt;/font&gt; masszor_id INT&lt;br&gt;nap VARCHAR(15)&lt;br&gt;kezdes TIME&lt;br&gt;befejezes TIME&lt;br&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="160" width="270" x="1210" y="420" as="geometry" />
+        </mxCell>
+        <mxCell id="rel9" edge="1" parent="1" source="Masszorok" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=ERone;startArrow=ERmany;endFill=0;strokeColor=#666666;fontSize=11;labelBackgroundColor=#FFFFFF;" target="Munkarend" value="1 : N">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="vDFXBCwEdx9beKdGb15V-3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=4;fillColor=#FFFFFF;strokeColor=#4F81BD;fontColor=#1F1F1F;fontSize=13;shadow=0;" value="&lt;div style=&quot;font-size:12px;line-height:1.5;padding:6px&quot;&gt;&lt;b&gt;Zonak&lt;/b&gt;&lt;br&gt;&lt;font color=&quot;#1565C0&quot;&gt;&lt;b&gt;PK&lt;/b&gt;&lt;/font&gt; zona_id INT&lt;br&gt;&lt;font color=&quot;#1565C0&quot;&gt;&lt;b&gt;FK&lt;/b&gt;&lt;/font&gt; helyiseg_id INT&lt;br&gt;nap VARCHAR(15)&lt;br&gt;kezdes TIME&lt;br&gt;befejezes TIME&lt;br&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="140" width="270" x="1140" y="820" as="geometry" />
+        </mxCell>
+        <mxCell id="vDFXBCwEdx9beKdGb15V-5" edge="1" parent="1" source="vDFXBCwEdx9beKdGb15V-3" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=ERone;startArrow=ERmany;endFill=0;strokeColor=#666666;fontSize=11;labelBackgroundColor=#FFFFFF;" target="Helyisegek" value="1 : N">
+          <mxGeometry relative="1" x="-0.2389" as="geometry">
+            <mxPoint x="1195" y="936" as="sourcePoint" />
+            <mxPoint x="970" y="870" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="MHIGxtxw2MgrD9JVDeFL-1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=4;fillColor=#FFFFFF;strokeColor=#4F81BD;fontColor=#1F1F1F;fontSize=13;shadow=0;" value="&lt;div style=&quot;font-size:12px;line-height:1.5;padding:6px&quot;&gt;&lt;b&gt;Kezeles&lt;/b&gt;&lt;br&gt;&lt;font color=&quot;#1565C0&quot;&gt;&lt;b&gt;PK&lt;/b&gt;&lt;/font&gt;&amp;nbsp;kezeles_id INT&lt;br&gt;&lt;font color=&quot;#1565C0&quot;&gt;&lt;b&gt;FK&lt;/b&gt;&lt;/font&gt;&amp;nbsp;masszor_id INT&lt;br&gt;&lt;font color=&quot;#1565C0&quot;&gt;&lt;b&gt;FK&lt;/b&gt;&lt;/font&gt;&amp;nbsp;olaj_id INT&lt;br&gt;&lt;br&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="140" width="270" x="640" y="260" as="geometry" />
+        </mxCell>
+        <mxCell id="MHIGxtxw2MgrD9JVDeFL-2" edge="1" parent="1" source="Idopontok" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=ERone;startArrow=ERmany;endFill=0;strokeColor=#666666;fontSize=11;labelBackgroundColor=#FFFFFF;" target="MHIGxtxw2MgrD9JVDeFL-1" value="1 : N">
+          <mxGeometry relative="1" x="0.0472" as="geometry">
+            <mxPoint x="595" y="856" as="sourcePoint" />
+            <mxPoint x="370" y="790" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="MHIGxtxw2MgrD9JVDeFL-3" edge="1" parent="1" source="Ertekelesek" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=ERone;startArrow=ERmany;endFill=0;strokeColor=#666666;fontSize=11;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" target="Idopontok" value="1 : N">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="460" y="393" as="sourcePoint" />
+            <mxPoint x="655" y="330" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="BBRO7t_zBVPHc1CaXyjL-1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=4;fillColor=#FFFFFF;strokeColor=#4F81BD;fontColor=#1F1F1F;fontSize=13;shadow=0;" value="&lt;div style=&quot;font-size:12px;line-height:1.5;padding:6px&quot;&gt;&lt;b&gt;Markak&lt;/b&gt;&lt;br&gt;&lt;font color=&quot;#1565C0&quot;&gt;&lt;b&gt;PK&lt;/b&gt;&lt;/font&gt;&amp;nbsp;marka_id INT&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;&amp;nbsp; &lt;b style=&quot;color: rgb(21, 101, 192);&quot;&gt;FK&amp;nbsp;&lt;/b&gt;olaj_id INT&lt;br&gt;nev VARCHAR(100)&lt;br&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="100" width="270" x="180" y="270" as="geometry" />
+        </mxCell>
+        <mxCell id="BBRO7t_zBVPHc1CaXyjL-2" edge="1" parent="1" source="BBRO7t_zBVPHc1CaXyjL-1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=ERone;startArrow=ERmany;endFill=0;strokeColor=#666666;fontSize=11;labelBackgroundColor=#FFFFFF;" target="Masszazsolajok" value="1 : N">
+          <mxGeometry relative="1" x="0.0282" as="geometry">
+            <mxPoint x="490" y="670" as="sourcePoint" />
+            <mxPoint x="785" y="600" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="BBRO7t_zBVPHc1CaXyjL-3" edge="1" parent="1" source="BBRO7t_zBVPHc1CaXyjL-1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=ERone;startArrow=ERmany;endFill=0;strokeColor=#666666;fontSize=11;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.5;exitDx=0;exitDy=0;followTerminals=0;libavoidRouting=1;entryX=0.25;entryY=1;entryDx=0;entryDy=0;" target="MHIGxtxw2MgrD9JVDeFL-1" value="1 : N">
+          <mxGeometry relative="1" x="0.1397" as="geometry">
+            <Array as="points">
+              <mxPoint x="547" y="320" />
+              <mxPoint x="547" y="420" />
+              <mxPoint x="708" y="420" />
+            </Array>
+            <mxPoint x="540" y="620" as="sourcePoint" />
+            <mxPoint x="835" y="550" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
